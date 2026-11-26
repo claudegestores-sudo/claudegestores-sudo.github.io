@@ -11,7 +11,7 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="canonical" href="https://claudegestores-sudo.github.io/">
 <meta property="og:url" content="https://claudegestores-sudo.github.io/">
-<meta property="og:image" content="https://claudegestores-sudo.github.io/img/logo.webp">
+<meta property="og:image" content="https://claudegestores-sudo.github.io/img/crest.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Casa Elite","slogan":"Prestige · Presence · Luxury","description":"Perfumes 100% originales de las grandes casas, con asesoría por notas.","telephone":"+1-501-665-5419","areaServed":"US","sameAs":["https://www.instagram.com/casaelite_scents/"]}</script>
@@ -133,6 +133,9 @@ footer .tag{font:italic 500 18px "Cormorant Garamond",serif;color:var(--gold)}
 .pair{align-self:flex-start;background:none;border:0;padding:4px 0;min-height:32px;color:var(--gold);font:500 14px Jost;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .pcimg{width:calc(100% + 36px);margin:-18px -18px 8px;aspect-ratio:4/3;object-fit:cover;border-radius:10px 10px 0 0;border-bottom:1px solid var(--gold-lo);display:block}
 .bb .bbimg{width:calc(100% + 36px);margin:-18px -18px 6px;aspect-ratio:4/3;object-fit:cover;border-radius:10px 10px 0 0;border-bottom:1px solid var(--gold-lo)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;width:100%;margin-top:6px}
+.filters select{min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:15px Jost;padding:0 14px;max-width:100%}
+.more{display:flex;justify-content:center;margin-top:22px}
 .empty{color:var(--muted);padding:30px 0}
 @media(max-width:960px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cat-grid{grid-template-columns:minmax(0,1fr)}.search{max-width:none;margin-left:0}}
@@ -195,6 +198,7 @@ footer .tag{font:italic 500 18px "Cormorant Garamond",serif;color:var(--gold)}
   <div class="head"><div><h2 class="gold" data-i="h_cat">Catálogo</h2><p data-i="p_cat">Los perfumes más buscados, por categoría. Son bajo pedido: te confirmamos disponibilidad y precio por mensaje.</p></div></div>
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="cat-grid" id="catgrid"></div>
+  <div class="more" id="more"></div>
   <p class="src" data-i="src_cat">Notas y valoraciones según Fragrantica. Las fotos son de nuestras publicaciones de Instagram.</p>
 </section>
 
@@ -299,23 +303,29 @@ function renderBB(){
  document.getElementById('coll').innerHTML=COLL[lang];
 }
 
-let CAT=[],tab='nicho',q='';
+let CAT=[],tab='nicho',q='',gen='',casa='',lim=24;
 const CN={nicho:{es:'Nicho',en:'Niche'},disenador:{es:'Diseñador',en:'Designer'},arabe:{es:'Árabe',en:'Arabic'},pares:{es:'Él & Ella',en:'Him & Her'}};
 const fmt=n=>Number(n).toLocaleString(lang==='es'?'es-US':'en-US');
 function renderCat(){
  const tb=document.getElementById('tabs'),g=document.getElementById('catgrid');if(!tb)return;
  const cnt=k=>k==='pares'?CAT.filter(p=>p.pair&&CAT.some(x=>x.name===p.pair)).length:CAT.filter(p=>p.cat===k).length;
- tb.innerHTML=Object.keys(CN).map(k=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${k===tab}">${CN[k][lang]}<small>${cnt(k)}</small></button>`).join('')+`<input class="search" id="q" type="search" value="${esc(q)}" placeholder="${lang==='es'?'Buscar perfume o casa':'Search fragrance or house'}" aria-label="${lang==='es'?'Buscar':'Search'}">`;
+ tb.innerHTML=Object.keys(CN).map(k=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${k===tab}">${CN[k][lang]}<small>${cnt(k)}</small></button>`).join('')+`<input class="search" id="q" type="search" value="${esc(q)}" placeholder="${lang==='es'?'Buscar perfume o casa':'Search fragrance or house'}" aria-label="${lang==='es'?'Buscar':'Search'}">`+`<div class="filters"><select id="fg" aria-label="${lang==='es'?'Para quién':'For whom'}"><option value="">${lang==='es'?'Hombre, mujer y unisex':'Men, women and unisex'}</option>${[['Hombre','Hombre','Men'],['Mujer','Mujer','Women'],['Unisex','Unisex','Unisex']].map(o=>`<option value="${o[0]}" ${gen===o[0]?'selected':''}>${lang==='es'?o[1]:o[2]}</option>`).join('')}</select><select id="fc" aria-label="${lang==='es'?'Casa':'House'}"><option value="">${lang==='es'?'Todas las casas':'All houses'}</option>${[...new Set(CAT.filter(p=>tab==='pares'||q||p.cat===tab).map(p=>p.brand))].sort().map(b=>`<option ${casa===b?'selected':''}>${esc(b)}</option>`).join('')}</select></div>`;
  const ql=q.toLowerCase();
  let L;
  if(q)L=CAT.filter(p=>(p.name+' '+p.brand).toLowerCase().includes(ql));
  else if(tab==='pares'){L=[];const seen=new Set();CAT.filter(p=>p.pair&&p.g[0]==='Hombre').forEach(m=>{const f=CAT.find(x=>x.name===m.pair);if(!f)return;if(!seen.has(m.name)){L.push(m);seen.add(m.name)}if(!seen.has(f.name+'|'+m.name)){L.push(f);seen.add(f.name+'|'+m.name)}});}
  else L=CAT.filter(p=>p.cat===tab);
+ if(gen)L=L.filter(p=>p.g[0]===gen);
+ if(casa)L=L.filter(p=>p.brand===casa);
+ const total=L.length;L=L.slice(0,lim);
  const i=lang==='es'?0:1;
  g.innerHTML=L.length?L.map(p=>`<article class="pc">${p.img?`<img class="pcimg" src="${esc(p.img)}" alt="${esc(p.brand+' '+p.name)}" loading="lazy">`:''}<div class="house">${esc(p.brand)}</div><h3>${esc(p.name)}</h3>${p.var?`<span class="igb vb">${lang==='es'?'Nueva variante':'New pair'}</span>`:''}${p.ig?`<span class="igb">${lang==='es'?'En nuestro Instagram':'On our Instagram'}</span>`:''}<div class="meta">${p.year?esc(p.year)+' · ':''}${esc(p.g[i])} · ${esc(CN[p.cat][lang])} · ★ ${esc(p.r)} (${fmt(p.v)} ${lang==='es'?'votos':'votes'})</div>${p.pair?`<button class="pair" data-q="${esc(p.pair)}">${lang==='es'?'Su pareja':'Its pair'}: ${esc(p.pair)}</button>`:''}<ul class="notes">${p.n.map(r=>`<li><span>${esc(r[i])}</span>${esc(r[2+i])}</li>`).join('')}</ul><a class="btn ghost" href="https://wa.me/15016655419?text=${encodeURIComponent((lang==='es'?'Hola Casa Elite, ¿tienen disponible ':'Hi Casa Elite, do you have ')+p.brand+' '+p.name+'?')}">${lang==='es'?'Preguntar disponibilidad':'Ask availability'}</a></article>`).join(''):`<p class="empty">${lang==='es'?'No lo tenemos en el catálogo todavía. Escríbenos y lo buscamos.':'Not in the catalog yet. Message us and we will look for it.'}</p>`;
- const inp=document.getElementById('q');inp.oninput=e=>{q=e.target.value;const pos=e.target.selectionStart;renderCat();const n=document.getElementById('q');n.focus();n.setSelectionRange(pos,pos)};
+ document.getElementById('more').innerHTML=total>lim?`<button class="btn ghost" id="mas">${lang==='es'?'Ver más':'Show more'} (${total-lim})</button>`:(total?`<p class="src">${total} ${lang==='es'?'perfumes':'fragrances'}</p>`:'');
+ document.getElementById('fg').onchange=e=>{gen=e.target.value;lim=24;renderCat()};document.getElementById('fc').onchange=e=>{casa=e.target.value;lim=24;renderCat()};
+ const inp=document.getElementById('q');inp.oninput=e=>{q=e.target.value;lim=24;const pos=e.target.selectionStart;renderCat();const n=document.getElementById('q');n.focus();n.setSelectionRange(pos,pos)};
 }
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;q='';renderCat()});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;q='';casa='';lim=24;renderCat()});
+document.getElementById('more').addEventListener('click',e=>{if(e.target.id==='mas'){lim+=24;renderCat()}});
 document.getElementById('catgrid').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;q=b.dataset.q;renderCat();document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})});
 fetch('catalogo.json').then(r=>r.json()).then(d=>{CAT=d;renderCat()}).catch(()=>{document.getElementById('catgrid').innerHTML='<p class="empty">Catálogo no disponible.</p>'});
 function render(){
