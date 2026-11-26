@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claudegestores-sudo.github.io/sitemap.xml

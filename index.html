@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Elite · Perfumes originales</title>
+<meta name="description" content="Casa Elite: perfumes 100% originales de las grandes casas en Estados Unidos. Creed, Rabanne, Carolina Herrera y más. Asesoría por notas y pedidos por WhatsApp o Instagram.">
+<meta property="og:title" content="Casa Elite · Prestige, Presence, Luxury">
+<meta property="og:description" content="Perfumes 100% originales, elegidos uno a uno. Pide por WhatsApp o Instagram.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png">
+<link rel="canonical" href="https://claudegestores-sudo.github.io/">
+<meta property="og:url" content="https://claudegestores-sudo.github.io/">
+<meta property="og:image" content="https://claudegestores-sudo.github.io/img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Casa Elite","slogan":"Prestige · Presence · Luxury","description":"Perfumes 100% originales de las grandes casas, con asesoría por notas.","telephone":"+1-501-665-5419","areaServed":"US","sameAs":["https://www.instagram.com/casaelite_scents/"]}</script>
+<style>
+/* VOICE: formal y cálido, como un asesor de maison que habla bajito.
+   IDEA: un estuche de presentación lacado: cuero negro, filetes de oro, nichos en arco donde vive cada frasco.
+   PICTURE: la vitrina de cuatro arcos con los frascos reales del cliente sobre mármol negro.
+   COLOUR and TYPE: negro cuero, oro foil y marfil (los del escudo); Cormorant Garamond + Jost.
+   LAYOUT: escudo y nombre centrados arriba, la vitrina como protagonista, luego guía, compra y preguntas. */
+:root{color-scheme:dark;--bg:#0c0b0a;--panel:#14110e;--line:#3a2f1f;--gold:#c9a45c;--gold-hi:#ecd59a;--gold-lo:#8a6a2e;--ink:#efe6d3;--muted:#b3a68e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .42 0 0 0 0 .3 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,header,footer{position:relative;z-index:1}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);color:var(--gold-hi)}
+h3{font-size:26px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.nw{white-space:nowrap}
+.gold{background:linear-gradient(100deg,var(--gold-lo),var(--gold-hi) 45%,var(--gold) 60%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);border:0;margin:0}
+/* nav */
+.nav{position:sticky;top:0;z-index:5;background:rgba(12,11,10,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand span{font:italic 500 24px "Cormorant Garamond",serif;color:var(--gold-hi)}
+.links{display:flex;gap:22px;margin-left:auto}
+.links a{text-decoration:none;color:var(--muted);font-size:15px}
+.links a:hover{color:var(--gold-hi)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--muted);font:500 13px Jost;padding:0 12px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#120e08}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font:500 15px Jost;text-decoration:none;cursor:pointer;border:1px solid var(--gold);transition:background .2s,color .2s}
+.btn.solid{background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));color:#140f07;border-color:transparent}
+.btn.ghost{color:var(--gold-hi)}
+.btn.ghost:hover{background:rgba(201,164,92,.12)}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+/* hero */
+.hero{text-align:center;padding-top:clamp(28px,4vw,48px)}
+.lockup{width:min(560px,92%);aspect-ratio:1284/1045;margin:0 auto;background:url(img/logo.webp) center/cover;-webkit-mask-image:radial-gradient(ellipse 58% 56% at 50% 47%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 58% 56% at 50% 47%,#000 62%,transparent 100%)}
+.hero .lead{font:500 clamp(22px,2.6vw,30px)/1.3 "Cormorant Garamond",serif;max-width:30ch;margin:-8px auto 0;color:var(--ink)}
+.hero .sub{color:var(--muted);max-width:52ch;margin:14px auto 0}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+/* vitrine */
+.vitrine{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(36px,5vw,64px)}
+.niche{position:relative;text-decoration:none;display:block}
+.arch{position:relative;aspect-ratio:3/4.1;border-radius:999px 999px 6px 6px;overflow:hidden;background:#000;box-shadow:0 30px 60px -30px #000,0 0 0 1px var(--gold-lo)}
+.arch::after{content:"";position:absolute;inset:7px;border-radius:999px 999px 3px 3px;border:1px solid rgba(236,213,154,.45);pointer-events:none}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.niche:hover .arch img{transform:scale(1.04)}
+.sweep{position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(236,213,154,.22) 50%,transparent 65%);transform:translateX(-120%);animation:sweep 2.4s .6s ease-out forwards}
+@keyframes sweep{to{transform:translateX(120%)}}
+.plate{text-align:center;padding-top:14px}
+.plate small{display:block;color:var(--muted);font-size:13px}
+.plate b{font:600 22px "Cormorant Garamond",serif;color:var(--gold-hi)}
+.vnote{color:var(--muted);font-size:13px;text-align:center;margin-top:18px}
+/* collection */
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.head p{color:var(--muted);max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--muted);font:500 14px Jost;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--gold);color:var(--gold-hi);background:rgba(201,164,92,.1)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:20px;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;transition:opacity .3s}
+.card.dim{opacity:.28}
+.card img{width:132px;height:176px;object-fit:cover;border-radius:66px 66px 4px 4px;border:1px solid var(--gold-lo)}
+.card .house{color:var(--muted);font-size:14px}
+.card h3{color:var(--gold-hi);margin:2px 0 6px}
+.fam{font-size:14px;color:var(--gold);margin-bottom:10px}
+.notes{display:grid;gap:4px;font-size:15px;margin:0;padding:0;list-style:none}
+.notes span{color:var(--muted);display:inline-block;width:5.2em}
+.card .btn{margin-top:14px;min-height:42px;padding:0 18px;font-size:14px}
+/* promise */
+.promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.promise div{border-top:1px solid var(--gold-lo);padding-top:18px}
+.promise h3{color:var(--gold-hi);margin-bottom:8px}
+.promise p{color:var(--muted)}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps li{counter-increment:s;padding:22px 18px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-hi);font:600 20px "Cormorant Garamond",serif;margin-bottom:14px}
+.steps b{display:block;font:600 22px "Cormorant Garamond",serif;color:var(--ink);margin-bottom:4px}
+.steps p{color:var(--muted);font-size:15px}
+/* faq */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font:600 22px "Cormorant Garamond",serif;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:32px;align-items:center}
+.faq summary::after{content:"+";color:var(--gold);font-size:26px}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin-top:8px}
+/* closing */
+.close{text-align:center}
+.close .crest{width:110px;height:110px;border-radius:50%;margin:0 auto 18px;display:block}
+.close p{color:var(--muted);max-width:46ch;margin:12px auto 0}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer .tag{font:italic 500 18px "Cormorant Garamond",serif;color:var(--gold)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tab{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--muted);font:600 19px 'Cormorant Garamond',serif;cursor:pointer}
+.tab[aria-selected=true]{background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));color:#140f07;border-color:transparent}
+.tab small{font:500 12px Jost;opacity:.8;margin-left:6px}
+.search{flex:1 1 220px;max-width:320px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:16px Jost;padding:0 18px;margin-left:auto}
+.cat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.pc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.pc .house{color:var(--gold);font-size:14px}
+.pc h3{font-size:24px;color:var(--gold-hi)}
+.pc .meta{color:var(--muted);font-size:13px}
+.pc .notes{font-size:14px;margin:6px 0 4px}
+.pc .notes span{width:4.9em}
+.pc .btn{margin-top:auto;min-height:40px;font-size:14px;padding:0 16px;align-self:flex-start}
+.igb{align-self:flex-start;font-size:12px;color:#140f07;background:var(--gold);border-radius:999px;padding:2px 10px;margin-bottom:2px}
+.vb{background:none;color:var(--gold-hi);border:1px solid var(--gold)}
+.pair{align-self:flex-start;background:none;border:0;padding:4px 0;min-height:32px;color:var(--gold);font:500 14px Jost;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.empty{color:var(--muted);padding:30px 0}
+@media(max-width:960px){.cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cat-grid{grid-template-columns:minmax(0,1fr)}.search{max-width:none;margin-left:0}}
+.line{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.bb{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.bb .top{display:flex;align-items:center;gap:14px}
+.bolt{width:34px;height:52px;flex:none}
+.bb .yr{color:var(--muted);font-size:13px}
+.bb h3{font-size:23px;color:var(--gold-hi)}
+.bb .meta{font-size:13px;color:var(--gold)}
+.bb .notes{font-size:14px}
+.bb .notes span{width:4.8em}
+.bb .btn{margin-top:auto;min-height:40px;font-size:14px;padding:0 16px;align-self:flex-start}
+.bb.own{padding:0;overflow:hidden;position:relative;min-height:260px}.bb.own img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.bb.own div{position:relative;margin-top:auto;padding:16px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85) 40%)}.bb.own b{font:600 22px 'Cormorant Garamond',serif;color:var(--gold-hi)}.bb.own small{display:block;color:var(--muted)}
+.coll{margin-top:18px;padding:16px 18px;border:1px dashed var(--gold-lo);border-radius:10px;color:var(--muted);font-size:15px}
+.coll b{color:var(--gold-hi);font-weight:500}
+.src{color:var(--muted);font-size:13px;margin-top:14px}
+@media(max-width:960px){.line{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.line{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){.vitrine{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:minmax(0,1fr)}.links{display:none}.lang{margin-left:auto}}
+@media(max-width:600px){.promise,.steps{grid-template-columns:minmax(0,1fr)}.card{grid-template-columns:96px minmax(0,1fr);gap:14px}.card img{width:96px;height:128px}.brand span{font-size:20px}.notes span{width:4.6em}}
+@media(prefers-reduced-motion:reduce){.sweep{display:none}html{scroll-behavior:auto}.arch img{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#inicio"><img src="img/crest.webp" alt="" width="44" height="44"><span>Casa Elite</span></a>
+  <nav class="links" aria-label="Secciones">
+    <a href="#coleccion" data-i="nav1">Vitrina</a><a href="#catalogo" data-i="nav4">Catálogo</a><a href="#badboy">Bad Boy</a><a href="#comprar" data-i="nav2">Cómo comprar</a><a href="#preguntas" data-i="nav3">Preguntas</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma"><button id="es" aria-pressed="true">ES</button><button id="en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<main>
+<section class="hero wrap band" id="inicio">
+  <div class="lockup" role="img" aria-label="Casa Elite · Prestige, Presence, Luxury"></div>
+  <h1 class="lead" data-i="lead">Perfumes originales de las grandes casas, elegidos uno a uno.</h1>
+  <p class="sub" data-i="sub">Te ayudamos a encontrar tu firma por sus notas, no por la moda. Escríbenos y te asesoramos en español o en inglés.</p>
+  <div class="ctas">
+    <a class="btn solid" href="https://wa.me/15016655419?text=Hola%20Casa%20Elite%2C%20quiero%20informaci%C3%B3n%20de%20un%20perfume" data-i="cta1">Pedir por WhatsApp</a>
+    <a class="btn ghost" href="https://www.instagram.com/casaelite_scents/" data-i="cta2">Ver Instagram</a>
+  </div>
+  <div class="vitrine" id="vitrina"></div>
+  <p class="vnote" data-i="vnote">Fotos de nuestros propios frascos, en estudio.</p>
+</section>
+
+<hr class="rule">
+
+<section class="wrap band" id="coleccion">
+  <div class="head">
+    <div><h2 class="gold" data-i="h_col">La vitrina de la casa</h2><p data-i="p_col">Elige por cómo quieres oler. Las notas están verificadas con la casa de cada perfume.</p></div>
+    <div class="chips" role="group" aria-label="Filtrar por familia" id="chips"></div>
+  </div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<hr class="rule">
+
+<section class="wrap band" id="catalogo">
+  <div class="head"><div><h2 class="gold" data-i="h_cat">Catálogo</h2><p data-i="p_cat">Los perfumes más buscados, por categoría. Son bajo pedido: te confirmamos disponibilidad y precio por mensaje.</p></div></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="cat-grid" id="catgrid"></div>
+  <p class="src" data-i="src_cat">Notas y valoraciones según Fragrantica.</p>
+</section>
+
+<hr class="rule">
+
+<section class="wrap band" id="badboy">
+  <div class="head"><div><h2 class="gold" data-i="h_bb">La línea Bad Boy completa</h2><p data-i="p_bb">Todas las versiones del rayo de Carolina Herrera, de la primera a la más nueva. Pregúntanos por la que buscas y te confirmamos disponibilidad.</p></div></div>
+  <div class="line" id="line"></div>
+  <p class="coll" id="coll"></p>
+  <p class="src" data-i="src_bb">Notas según Carolina Herrera y tiendas autorizadas. El color del rayo indica el color de cada frasco.</p>
+</section>
+
+<section class="wrap band" style="padding-top:0">
+  <div class="promise">
+    <div><h3 data-i="p1t">Solo originales</h3><p data-i="p1">Trabajamos solo frascos originales de las grandes casas. Antes de comprar, pídenos fotos del frasco y de la caja.</p></div>
+    <div><h3 data-i="p2t">Asesoría por notas</h3><p data-i="p2">Dinos qué perfumes te gustan y te proponemos dos o tres con la misma familia olfativa.</p></div>
+    <div><h3 data-i="p3t">Trato de casa</h3><p data-i="p3">Te atendemos persona a persona, en español o en inglés, de principio a fin.</p></div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section class="wrap band" id="comprar">
+  <div class="head"><div><h2 class="gold" data-i="h_buy">Cómo comprar</h2><p data-i="p_buy">Por ahora no vendemos en línea: cada pedido se confirma en conversación.</p></div></div>
+  <ol class="steps">
+    <li><b data-i="s1t">Escríbenos</b><p data-i="s1">Por WhatsApp o Instagram, con el perfume que buscas o lo que te gusta oler.</p></li>
+    <li><b data-i="s2t">Te asesoramos</b><p data-i="s2">Confirmamos disponibilidad, tamaño y te recomendamos opciones parecidas.</p></li>
+    <li><b data-i="s3t">Confirmas</b><p data-i="s3">Acordamos precio, forma de pago y entrega antes de apartar tu frasco.</p></li>
+    <li><b data-i="s4t">Lo recibes</b><p data-i="s4">Te avisamos cuando sale y te acompañamos hasta que lo tengas en tus manos.</p></li>
+  </ol>
+</section>
+
+<section class="wrap band faq" id="preguntas" style="padding-top:0">
+  <h2 class="gold" data-i="h_faq" style="margin-bottom:12px">Preguntas</h2>
+  <details><summary data-i="q1">¿Los perfumes son originales?</summary><p data-i="a1">Sí. Solo trabajamos frascos originales de las casas que ves en la vitrina. Pídenos fotos del frasco y de la caja antes de comprar.</p></details>
+  <details><summary data-i="q2">¿Puedo pedir un perfume que no aparece aquí?</summary><p data-i="a2">Claro. Escríbenos el nombre y te confirmamos si lo conseguimos y en cuánto tiempo.</p></details>
+  <details><summary data-i="q3">¿Cómo sé cuál me queda?</summary><p data-i="a3">Cuéntanos dos o tres perfumes que te gusten. Con sus notas te proponemos opciones de la misma familia.</p></details>
+  <details><summary data-i="q4">¿Hacen envíos?</summary><p data-i="a4">Estamos en Estados Unidos. Escríbenos con tu ciudad y te confirmamos entrega o envío para tu caso.</p></details>
+</section>
+
+<hr class="rule">
+
+<section class="wrap band close">
+  <img class="crest" src="img/crest.webp" alt="Escudo de Casa Elite" width="110" height="110">
+  <h2 class="gold" data-i="h_end">Tu próxima firma está en la vitrina</h2>
+  <p data-i="p_end">Escríbenos hoy y te respondemos personalmente.</p>
+  <div class="ctas">
+    <a class="btn solid" href="https://wa.me/15016655419" data-i="cta1b">Escribir por WhatsApp</a>
+    <a class="btn ghost" href="https://www.instagram.com/casaelite_scents/">@casaelite_scents</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span class="tag">Prestige · Presence · Luxury</span>
+  <span><span class="nw">WhatsApp +1 (501) 665-5419</span> · <span class="nw">Instagram @casaelite_scents</span></span>
+  <span data-i="foot">© 2026 Casa Elite. Las marcas pertenecen a sus casas.</span>
+</div></footer>
+
+<script>
+{
+const P=[
+ {id:'himalaya',img:'img/himalaya.webp',house:'Creed',name:'Himalaya',fam:{es:'Amaderado fresco, especiado',en:'Woody fresh, spicy'},tags:['citrico','especiado'],
+  n:{es:[['Salida','Limón, mandarina, bergamota'],['Corazón','Enebro, nuez moscada, pimienta'],['Fondo','Sándalo, vetiver, cedro']],en:[['Top','Lemon, mandarin, bergamot'],['Heart','Juniper, nutmeg, pepper'],['Base','Sandalwood, vetiver, cedar']]}},
+ {id:'aventus',img:'img/aventus.webp',house:'Creed',name:'Absolu Aventus',fam:{es:'Maderas secas, cítrico, afrutado',en:'Dry woods, citrus, fruity'},tags:['citrico','especiado','afrutado'],
+  n:{es:[['Salida','Grosella negra, bergamota, pomelo, jengibre'],['Corazón','Piña, cardamomo, canela'],['Fondo','Vetiver, musgo de roble, almizcle']],en:[['Top','Blackcurrant, bergamot, grapefruit, ginger'],['Heart','Pineapple, cardamom, cinnamon'],['Base','Vetiver, oakmoss, musk']]}},
+ {id:'phantom',img:'img/phantom.webp',house:'Rabanne',name:'Phantom',fam:{es:'Aromático, cítrico y amaderado',en:'Aromatic, citrus and woody'},tags:['citrico','dulce'],
+  n:{es:[['Salida','Lavanda cremosa, limón'],['Corazón','Vetiver, pachulí'],['Fondo','Vainilla amaderada']],en:[['Top','Creamy lavender, lemon'],['Heart','Vetiver, patchouli'],['Base','Woody vanilla']]}},
+ {id:'badboy',img:'img/ch.webp',house:'Carolina Herrera',name:'Bad Boy',fam:{es:'Ámbar aromático',en:'Ambery aromatic'},tags:['especiado','dulce'],
+  n:{es:[['Clave','Pimienta negra y blanca, bergamota italiana']],en:[['Key','Black and white pepper, Italian bergamot']]}}
+];
+const F=[['todos',{es:'Todos',en:'All'}],['citrico',{es:'Cítrico',en:'Citrus'}],['especiado',{es:'Especiado',en:'Spicy'}],['dulce',{es:'Dulce y ámbar',en:'Sweet & amber'}],['afrutado',{es:'Afrutado',en:'Fruity'}]];
+const T={en:{nav1:'Vitrine',nav2:'How to buy',nav3:'Questions',lead:'Original fragrances from the great houses, chosen one by one.',sub:'We help you find your signature by its notes, not by trends. Message us and we will advise you in English or Spanish.',cta1:'Order on WhatsApp',cta2:'See Instagram',vnote:'Photos of our own bottles, shot in studio.',h_col:'The house vitrine',p_col:'Choose by how you want to smell. Notes are checked against each fragrance house.',p1t:'Originals only',p1:'We only carry original bottles from the great houses. Before you buy, ask us for photos of the bottle and box.',p2t:'Advice by notes',p2:'Tell us which fragrances you love and we suggest two or three from the same olfactive family.',p3t:'Personal service',p3:'One person helps you from start to finish, in English or Spanish.',h_buy:'How to buy',p_buy:'We do not sell online yet: every order is confirmed in conversation.',s1t:'Message us',s1:'On WhatsApp or Instagram, with the fragrance you want or what you like to smell.',s2t:'We advise you',s2:'We confirm availability and size, and suggest similar options.',s3t:'You confirm',s3:'We agree on price, payment and delivery before we reserve your bottle.',s4t:'You receive it',s4:'We let you know when it ships and stay with you until it is in your hands.',h_faq:'Questions',q1:'Are the fragrances original?',a1:'Yes. We only carry original bottles from the houses in the vitrine. Ask us for photos of the bottle and box before you buy.',q2:'Can I order a fragrance that is not listed?',a2:'Of course. Send us the name and we will confirm if we can get it and how long it takes.',q3:'How do I know which one suits me?',a3:'Tell us two or three fragrances you like. From their notes we suggest options in the same family.',q4:'Do you ship?',a4:'We are in the United States. Message us with your city and we will confirm delivery or shipping for you.',h_end:'Your next signature is in the vitrine',p_end:'Message us today and we will answer personally.',cta1b:'Message on WhatsApp',nav4:'Catalog',h_cat:'Catalog',p_cat:'The most searched fragrances, by category. Made to order: we confirm availability and price by message.',src_cat:'Notes and ratings from Fragrantica.',h_bb:'The complete Bad Boy line',p_bb:'Every version of the Carolina Herrera lightning bolt, from the first to the newest. Ask us for the one you want and we will confirm availability.',src_bb:'Notes per Carolina Herrera and authorized retailers. The bolt colour shows each bottle colour.',foot:'© 2026 Casa Elite. Brands belong to their houses.',ask:'Ask about it'},es:{ask:'Preguntar por este'}};
+const ES={};document.querySelectorAll('[data-i]').forEach(e=>ES[e.dataset.i]=e.textContent);
+let lang='es',filt='todos';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=p=>'https://wa.me/15016655419?text='+encodeURIComponent((lang==='es'?'Hola Casa Elite, me interesa ':'Hi Casa Elite, I am interested in ')+p.house+' '+p.name);
+const vit=document.getElementById('vitrina'),cards=document.getElementById('cards'),chips=document.getElementById('chips');
+vit.innerHTML=P.map(p=>`<a class="niche" href="#c-${p.id}"><div class="arch"><img src="${p.img}" alt="${esc(p.house+' '+p.name)}" loading="eager"><div class="sweep"></div></div><div class="plate"><small>${esc(p.house)}</small><b>${esc(p.name)}</b></div></a>`).join('');
+
+const BB=[
+ {y:2019,name:'Bad Boy',c:{es:'Eau de Toilette',en:'Eau de Toilette'},col:['#2a2a2e','#0d0d0f'],fam:{es:'Ámbar aromático · frasco negro',en:'Ambery aromatic · black bottle'},
+  n:{es:[['Salida','Pimienta negra y blanca, bergamota verde'],['Corazón','Salvia, cedro'],['Fondo','Haba tonka, cacao']],en:[['Top','Black and white pepper, green bergamot'],['Heart','Sage, cedarwood'],['Base','Tonka bean, cocoa']]}},
+ {y:2021,name:'Bad Boy Le Parfum',c:{es:'Parfum',en:'Parfum'},col:['#1a1a1a','#050505'],fam:{es:'Amaderado · negro mate',en:'Woody · matte black'},
+  n:{es:[['Salida','Pomelo, cáñamo'],['Corazón','Pimienta negra, geranio'],['Fondo','Cuero, vetiver']],en:[['Top','Grapefruit, hemp'],['Heart','Black pepper, geranium'],['Base','Leather, vetiver']]}},
+ {y:2022,name:'Bad Boy Extreme',c:{es:'Eau de Parfum',en:'Eau de Parfum'},col:['#d4a94e','#141210'],fam:{es:'Ámbar aromático amaderado · negro y oro',en:'Ambery aromatic woody · black and gold'},
+  n:{es:[['Salida','Salvia, jengibre'],['Corazón','Vetiver, cacao'],['Fondo','Haba tonka, pachulí']],en:[['Top','Sage, ginger'],['Heart','Vetiver, cocoa'],['Base','Tonka bean, patchouli']]}},
+ {y:2022,name:'Bad Boy Cobalt',c:{es:'Eau de Parfum (Parfum Électrique)',en:'Eau de Parfum (Parfum Électrique)'},col:['#3d6bd6','#13265e'],fam:{es:'Aromático fresco · azul cobalto',en:'Fresh aromatic · cobalt blue'},
+  n:{es:[['Salida','Pimienta rosa, lavanda'],['Corazón','Geranio, ciruela negra'],['Fondo','Trufa, vetiver']],en:[['Top','Pink pepper, lavender'],['Heart','Geranium, black plum'],['Base','Truffle, vetiver']]}},
+ {y:2024,name:'Bad Boy Cobalt Elixir',c:{es:'Eau de Parfum',en:'Eau de Parfum'},col:['#2f4f9e','#07080c'],fam:{es:'Ámbar aromático · azul humo a negro',en:'Ambery aromatic · smoky blue to black'},
+  n:{es:[['Salida','Salvia, pimienta negra'],['Corazón','Trufa negra, maderas resinosas'],['Fondo','Vainilla, olíbano']],en:[['Top','Sage, black pepper'],['Heart','Black truffle, resinous woods'],['Base','Vanilla, olibanum']]}},
+ {y:2025,name:'Bad Boy Elixir',c:{es:'Eau de Parfum',en:'Eau de Parfum'},col:['#8a5a34','#3a2312'],fam:{es:'Cuero amaderado aromático · marrón',en:'Woody aromatic leather · brown'},
+  n:{es:[['Salida','Salvia, bergamota, mandarina'],['Corazón','Cuero'],['Fondo','Cedro']],en:[['Top','Sage, bergamot, mandarin'],['Heart','Leather'],['Base','Cedarwood']]}},
+ {y:2026,name:'Bad Boy Cobalt Absolute',c:{es:'Eau de Parfum',en:'Eau de Parfum'},col:['#c9a45c','#1b3a8f'],fam:{es:'Amaderado especiado · cobalto con oro',en:'Woody spicy · cobalt with gold'},
+  n:{es:[['Salida','Lavanda azul, salvia'],['Corazón','Trufa blanca, vainilla'],['Fondo','Madera de roble']],en:[['Top','Blue lavender, sage'],['Heart','White truffle, vanilla'],['Base','Oakwood']]}}
+];
+const COLL={es:'<b>Ediciones de colección</b> con el perfume Bad Boy en frascos especiales: Superstars (2021), Gold Fantasy (2022), Dazzling Garden (2023) y Sparkling Ice (2024, blanco escarchado con oro). Salen por temporada: pregúntanos si queda alguna.',en:'<b>Collector editions</b> with the Bad Boy scent in special bottles: Superstars (2021), Gold Fantasy (2022), Dazzling Garden (2023) and Sparkling Ice (2024, frosted white with gold). They are seasonal: ask us if any are left.'};
+const bolt=(c,i)=>`<svg class="bolt" viewBox="0 0 34 52" aria-hidden="true"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></linearGradient></defs><path d="M20 1 4 29h11l-4 22L30 20H18z" fill="url(#g${i})" stroke="#c9a45c" stroke-width="1"/></svg>`;
+function renderBB(){
+ const ask=lang==='es'?'Preguntar':'Ask';
+ document.getElementById('line').innerHTML=BB.map((b,i)=>`<article class="bb"><div class="top">${bolt(b.col,i)}<div><div class="yr">${b.y} · ${esc(b.c[lang])}</div><h3>${esc(b.name)}</h3></div></div><div class="meta">${esc(b.fam[lang])}</div><ul class="notes">${b.n[lang].map(([a,t])=>`<li><span>${esc(a)}</span>${esc(t)}</li>`).join('')}</ul><a class="btn ghost" href="https://wa.me/15016655419?text=${encodeURIComponent((lang==='es'?'Hola Casa Elite, busco Carolina Herrera ':'Hi Casa Elite, I am looking for Carolina Herrera ')+b.name)}">${ask}</a></article>`).join('')+`<a class="bb own" href="#c-badboy"><img src="img/ch.webp" alt="" loading="lazy"><div><small>${lang==='es'?'Foto de nuestro frasco':'Photo of our bottle'}</small><b>${lang==='es'?'Ya en la vitrina':'Already in the vitrine'}</b></div></a>`;
+ document.getElementById('coll').innerHTML=COLL[lang];
+}
+
+let CAT=[],tab='nicho',q='';
+const CN={nicho:{es:'Nicho',en:'Niche'},disenador:{es:'Diseñador',en:'Designer'},arabe:{es:'Árabe',en:'Arabic'},pares:{es:'Él & Ella',en:'Him & Her'}};
+const fmt=n=>Number(n).toLocaleString(lang==='es'?'es-US':'en-US');
+function renderCat(){
+ const tb=document.getElementById('tabs'),g=document.getElementById('catgrid');if(!tb)return;
+ const cnt=k=>k==='pares'?CAT.filter(p=>p.pair&&CAT.some(x=>x.name===p.pair)).length:CAT.filter(p=>p.cat===k).length;
+ tb.innerHTML=Object.keys(CN).map(k=>`<button class="tab" role="tab" data-t="${k}" aria-selected="${k===tab}">${CN[k][lang]}<small>${cnt(k)}</small></button>`).join('')+`<input class="search" id="q" type="search" value="${esc(q)}" placeholder="${lang==='es'?'Buscar perfume o casa':'Search fragrance or house'}" aria-label="${lang==='es'?'Buscar':'Search'}">`;
+ const ql=q.toLowerCase();
+ let L;
+ if(q)L=CAT.filter(p=>(p.name+' '+p.brand).toLowerCase().includes(ql));
+ else if(tab==='pares'){L=[];const seen=new Set();CAT.filter(p=>p.pair&&p.g[0]==='Hombre').forEach(m=>{const f=CAT.find(x=>x.name===m.pair);if(!f)return;if(!seen.has(m.name)){L.push(m);seen.add(m.name)}if(!seen.has(f.name+'|'+m.name)){L.push(f);seen.add(f.name+'|'+m.name)}});}
+ else L=CAT.filter(p=>p.cat===tab);
+ const i=lang==='es'?0:1;
+ g.innerHTML=L.length?L.map(p=>`<article class="pc"><div class="house">${esc(p.brand)}</div><h3>${esc(p.name)}</h3>${p.var?`<span class="igb vb">${lang==='es'?'Nueva variante':'New pair'}</span>`:''}${p.ig?`<span class="igb">${lang==='es'?'En nuestro Instagram':'On our Instagram'}</span>`:''}<div class="meta">${p.year?esc(p.year)+' · ':''}${esc(p.g[i])} · ${esc(CN[p.cat][lang])} · ★ ${esc(p.r)} (${fmt(p.v)} ${lang==='es'?'votos':'votes'})</div>${p.pair?`<button class="pair" data-q="${esc(p.pair)}">${lang==='es'?'Su pareja':'Its pair'}: ${esc(p.pair)}</button>`:''}<ul class="notes">${p.n.map(r=>`<li><span>${esc(r[i])}</span>${esc(r[2+i])}</li>`).join('')}</ul><a class="btn ghost" href="https://wa.me/15016655419?text=${encodeURIComponent((lang==='es'?'Hola Casa Elite, ¿tienen disponible ':'Hi Casa Elite, do you have ')+p.brand+' '+p.name+'?')}">${lang==='es'?'Preguntar disponibilidad':'Ask availability'}</a></article>`).join(''):`<p class="empty">${lang==='es'?'No lo tenemos en el catálogo todavía. Escríbenos y lo buscamos.':'Not in the catalog yet. Message us and we will look for it.'}</p>`;
+ const inp=document.getElementById('q');inp.oninput=e=>{q=e.target.value;const pos=e.target.selectionStart;renderCat();const n=document.getElementById('q');n.focus();n.setSelectionRange(pos,pos)};
+}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;tab=b.dataset.t;q='';renderCat()});
+document.getElementById('catgrid').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;q=b.dataset.q;renderCat();document.getElementById('catalogo').scrollIntoView({behavior:'smooth'})});
+fetch('catalogo.json').then(r=>r.json()).then(d=>{CAT=d;renderCat()}).catch(()=>{document.getElementById('catgrid').innerHTML='<p class="empty">Catálogo no disponible.</p>'});
+function render(){
+ renderBB();renderCat();
+ chips.innerHTML=F.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k===filt}">${esc(l[lang])}</button>`).join('');
+ cards.innerHTML=P.map(p=>`<article class="card${filt!=='todos'&&!p.tags.includes(filt)?' dim':''}" id="c-${p.id}"><img src="${p.img}" alt="" loading="lazy"><div><div class="house">${esc(p.house)}</div><h3>${esc(p.name)}</h3><div class="fam">${esc(p.fam[lang])}</div><ul class="notes">${p.n[lang].map(([a,b])=>`<li><span>${esc(a)}</span>${esc(b)}</li>`).join('')}</ul><a class="btn ghost" href="${wa(p)}">${esc((T[lang]||{}).ask)}</a></div></article>`).join('');
+}
+function setLang(l){
+ lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.textContent=l==='en'&&T.en[k]?T.en[k]:ES[k]});
+ document.getElementById('es').setAttribute('aria-pressed',l==='es');document.getElementById('en').setAttribute('aria-pressed',l==='en');
+ try{localStorage.setItem('ce_lang',l)}catch(e){}
+ render();
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filt=b.dataset.f;render()});
+document.getElementById('es').onclick=()=>setLang('es');document.getElementById('en').onclick=()=>setLang('en');
+let saved='es';try{saved=localStorage.getItem('ce_lang')||(navigator.language||'').slice(0,2)}catch(e){}
+setLang(saved==='en'?'en':'es');
+}
+</script>
+</body>
+</html>
